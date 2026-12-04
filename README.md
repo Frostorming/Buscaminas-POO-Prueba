@@ -11,3 +11,27 @@ Proyecto desarrollado en **Java (Eclipse IDE)** para la asignatura de **Programa
 - `excepciones`: Excepción personalizada `Casilla_Descubierta.java`.
 - `persistencia`: Interfaz `Archivo.java` y clase `Archivo_Binario.java` para guardar y cargar partidas.
 - `test/modelo`: Pruebas unitarias en `Tablero_Test.java` (JUnit 5).
+
+Cómo Jugar
+El tablero es de 10×10 (filas A–J y columnas 1–10) con 10 minas ocultas:
+
+- : Casilla cubierta.
+
+V : Espacio vacío seleccionado (sin minas alrededor; abre en cascada las casillas vecinas vacías).
+
+1–8 : Cantidad de minas en las casillas adyacentes.
+
+P : Casilla marcada por el jugador como posible mina.
+
+X : Ubicación de una mina (revelada al finalizar si pierdes).
+
+Opciones del Menú
+Descubrir casilla: ingresa una coordenada como B3 o F8.
+
+Marcar / Desmarcar posible mina: coloca o quita la marca P (ejemplo: D8).
+
+Guardar partida: guarda el avance en partida_buscaminas.sav.
+
+Cargar partida: recupera la última partida guardada.
+
+Salir: cierra el juego.
