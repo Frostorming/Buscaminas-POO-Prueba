@@ -12,7 +12,8 @@ Proyecto desarrollado en **Java (Eclipse IDE)** para la asignatura de **Programa
 - `persistencia`: Interfaz `Archivo.java` y clase `Archivo_Binario.java` para guardar y cargar partidas.
 - `test/modelo`: Pruebas unitarias en `Tablero_Test.java` (JUnit 5).
 
-Cómo Jugar
+### Cómo Jugar
+
 El tablero es de 10×10 (filas A–J y columnas 1–10) con 10 minas ocultas:
 
 - : Casilla cubierta.
