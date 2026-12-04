@@ -14,25 +14,18 @@ Proyecto desarrollado en **Java (Eclipse IDE)** para la asignatura de **Programa
 
 ### Cómo Jugar
 
-El tablero es de 10×10 (filas A–J y columnas 1–10) con 10 minas ocultas:
+El tablero es de **10×10** (filas `A`–`J` y columnas `1`–`10`) con **10 minas ocultas**:
 
-- : Casilla cubierta.
+- `-` : Casilla cubierta.
+- `V` : Espacio vacío seleccionado (sin minas alrededor; abre en cascada las casillas vecinas vacías).
+- `1`–`8` : Cantidad de minas en las casillas adyacentes.
+- `P` : Casilla marcada por el jugador como posible mina.
+- `X` : Ubicación de una mina (revelada al finalizar si pierdes).
 
-V : Espacio vacío seleccionado (sin minas alrededor; abre en cascada las casillas vecinas vacías).
+#### Opciones del Menú
 
-1–8 : Cantidad de minas en las casillas adyacentes.
-
-P : Casilla marcada por el jugador como posible mina.
-
-X : Ubicación de una mina (revelada al finalizar si pierdes).
-
-Opciones del Menú
-Descubrir casilla: ingresa una coordenada como B3 o F8.
-
-Marcar / Desmarcar posible mina: coloca o quita la marca P (ejemplo: D8).
-
-Guardar partida: guarda el avance en partida_buscaminas.sav.
-
-Cargar partida: recupera la última partida guardada.
-
-Salir: cierra el juego.
+1. **Descubrir casilla:** ingresa una coordenada como `B3` o `F8`.
+2. **Marcar / Desmarcar posible mina:** coloca o quita la marca `P` (ejemplo: `D8`).
+3. **Guardar partida:** guarda el avance en `partida_buscaminas.sav`.
+4. **Cargar partida:** recupera la última partida guardada.
+5. **Salir:** cierra el juego.
